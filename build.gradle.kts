@@ -1,6 +1,6 @@
 plugins {
 // Uncomment if you are using IntelliJ.
-//  idea
+    idea
     java
     id("com.azuredoom.hytale-tools") version "1.+"
 }
@@ -34,7 +34,7 @@ hytaleTools {
     patchline = property("patchline").toString()
     injectServerJavadocsIntoSources = property("injectServerJavadocsIntoSources").toString().toBoolean()
     generateAssetsBinary = property("generateAssetsBinary").toString().toBoolean()
-    // hytaleHomeOverride = property("hytaleHomeOverride").toString()
+    hytaleHomeOverride = property("hytaleHomeOverride").toString()
 }
 
 repositories {

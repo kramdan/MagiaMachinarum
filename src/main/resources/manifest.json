@@ -1,16 +1,16 @@
 {
     "Group": "HytaleModding",
-    "Name": "ExamplePlugin",
-    "Version": "0.0.0",
-    "Description": "Description of your plugin",
+    "Name": "MakinoMagica",
+    "Version": "0.0.1",
+    "Description": "Bringing the magic of machines to Hytale: Makino Magica! ",
     "Authors": [
         {
-            "Name": "Your_Name",
-            "Email": "your.email@example.com",
-            "Url": "https://your-website.com"
+            "Name": "kramdan",
+            "Email": "daniel.kramer.j@gmail.com",
+            "Url": "https://github.com/kramdan"
         }
     ],
-    "Website": "https://your-plugin-website.com",
+    "Website": "https://github.com/kramdan/MakinoMagica",
     "DisabledByDefault": false,
     "IncludesAssetPack": true,
     "Dependencies": {
@@ -19,7 +19,7 @@
     "OptionalDependencies": {
         
     },
-    "ServerVersion": ">=0.5.3 <0.6.0",
+    "ServerVersion": ">=0.7.5 <0.8.0",
     "Main": "dev.hytalemodding.ExamplePlugin",
     "UpdateChecker": {
         "CurseForge": ""
