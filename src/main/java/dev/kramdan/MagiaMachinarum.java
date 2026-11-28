@@ -10,7 +10,7 @@ import dev.kramdan.events.ExampleEvent;
 
 import javax.annotation.Nonnull;
 
-public class ExamplePlugin extends JavaPlugin {
+public class MagiaMachinarum extends JavaPlugin {
 
     private static Config<ExampleConfig> config = null;
 

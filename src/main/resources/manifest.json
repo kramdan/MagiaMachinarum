@@ -1,8 +1,8 @@
 {
     "Group": "kramdan",
-    "Name": "MakinoMagica",
+    "Name": "MagiaMachinarum",
     "Version": "0.0.1",
-    "Description": "Bringing the magic of machines to Hytale: Makino Magica! ",
+    "Description": "Bringing the magic of machines to Hytale!",
     "Authors": [
         {
             "Name": "kramdan",
@@ -10,7 +10,7 @@
             "Url": "https://github.com/kramdan"
         }
     ],
-    "Website": "https://github.com/kramdan/MakinoMagica",
+    "Website": "https://github.com/kramdan/MagiaMachinarum",
     "DisabledByDefault": false,
     "IncludesAssetPack": true,
     "Dependencies": {
@@ -20,7 +20,7 @@
         
     },
     "ServerVersion": ">=0.7.5 <0.8.0",
-    "Main": "dev.kramdan.ExamplePlugin",
+    "Main": "dev.kramdan.MagiaMachinarum",
     "UpdateChecker": {
         "CurseForge": ""
     }
