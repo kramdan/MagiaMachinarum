@@ -1,5 +1,4 @@
 plugins {
-// Uncomment if you are using IntelliJ.
     idea
     java
     id("com.azuredoom.hytale-tools") version "1.+"
@@ -46,10 +45,9 @@ tasks.named<Jar>("jar") {
     archiveVersion.set(project.property("version").toString())
 }
 
-// Uncomment if you are using IntelliJ.
-// idea {
-//     module {
-//         isDownloadSources = true
-//         isDownloadJavadoc = true
-//     }
-// }
+idea {
+    module {
+        isDownloadSources = true
+        isDownloadJavadoc = true
+    }
+}

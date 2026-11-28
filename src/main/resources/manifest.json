@@ -1,5 +1,5 @@
 {
-    "Group": "HytaleModding",
+    "Group": "kramdan",
     "Name": "MakinoMagica",
     "Version": "0.0.1",
     "Description": "Bringing the magic of machines to Hytale: Makino Magica! ",
@@ -20,7 +20,7 @@
         
     },
     "ServerVersion": ">=0.7.5 <0.8.0",
-    "Main": "dev.hytalemodding.ExamplePlugin",
+    "Main": "dev.kramdan.ExamplePlugin",
     "UpdateChecker": {
         "CurseForge": ""
     }

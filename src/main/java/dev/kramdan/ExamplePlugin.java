@@ -1,12 +1,12 @@
-package dev.hytalemodding;
+package dev.kramdan;
 
 import com.hypixel.hytale.server.core.event.events.player.PlayerReadyEvent;
 import com.hypixel.hytale.server.core.plugin.JavaPlugin;
 import com.hypixel.hytale.server.core.plugin.JavaPluginInit;
 import com.hypixel.hytale.server.core.util.Config;
-import dev.hytalemodding.commands.ExampleCommand;
-import dev.hytalemodding.config.ExampleConfig;
-import dev.hytalemodding.events.ExampleEvent;
+import dev.kramdan.commands.ExampleCommand;
+import dev.kramdan.config.ExampleConfig;
+import dev.kramdan.events.ExampleEvent;
 
 import javax.annotation.Nonnull;
 
