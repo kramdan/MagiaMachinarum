@@ -17,7 +17,7 @@ public class MagiaMachinarum extends JavaPlugin {
 
     public MagiaMachinarum(@Nonnull JavaPluginInit init) {
         super(init);
-        config = this.withConfig("example_config", ExampleConfig.CODEC);
+        config = this.withConfig("magia_machinarum_config", ExampleConfig.CODEC);
     }
 
     @Override
